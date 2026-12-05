@@ -57,6 +57,12 @@ name = student[1]
 marks = student[2]
 print(f"'{roll_no}','{name}','{marks}'")
 
+student_list = list(student)
+student_list[2] = 95
+student = tuple(student_list)
+print(f"Updated_list: ", {student})
+
+
 
 
 # student[2] = 95 # TypeError: 'tuple' object does not support item assignment
