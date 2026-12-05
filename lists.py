@@ -51,18 +51,26 @@
 # print(c) # C will not cahnged because we makes c the copy of a and any change in original list will no effect its copy means c
 
 
-student = ("BSIT-12", "Sara", 88)
-roll_no = student[0]
-name = student[1]
-marks = student[2]
-print(f"'{roll_no}','{name}','{marks}'")
+# student = ("BSIT-12", "Sara", 88)
+# roll_no = student[0]
+# name = student[1]
+# marks = student[2]
+# print(f"'{roll_no}','{name}','{marks}'")
 
-student_list = list(student)
-student_list[2] = 95
-student = tuple(student_list)
-print(f"Updated_list: ", {student})
-
-
-
+# student_list = list(student)
+# student_list[2] = 95
+# student = tuple(student_list)
+# print(f"Updated_list: ", {student})
 
 # student[2] = 95 # TypeError: 'tuple' object does not support item assignment
+
+# votes = ("A", "B", "A", "C", "A", "B")
+# print(f"A=",votes.count("A"))
+# print(f"B=",votes.count("B"))
+# print(f"C=",votes.count("C"))
+# print(votes.index("C"))
+
+scores = [45, 82, 67, 91, 73] 
+for score in scores:
+    max in score
+scores()
