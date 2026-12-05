@@ -69,8 +69,3 @@
 # print(f"B=",votes.count("B"))
 # print(f"C=",votes.count("C"))
 # print(votes.index("C"))
-
-scores = [45, 82, 67, 91, 73] 
-for score in scores:
-    max in score
-scores()
